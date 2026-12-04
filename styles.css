@@ -3,18 +3,18 @@
 ========================================= */
 
 :root {
-    --bg-color: #0B0B0B;
-    --card-bg: #151010;
-    --card-bg-hover: #241215;
+    --bg-color: #F4D6DC;
+    --card-bg: #FFFFFF;
+    --card-bg-hover: #FCE9ED;
 
-    --primary-color: #5B0F18;
-    --primary-light: #F8F1E7;
-    --primary-dark: #3D0A10;
+    --primary-color: #720002;
+    --primary-light: #F4D6DC;
+    --primary-dark: #720002;
 
-    --text-color: #F8F1E7;
-    --text-muted: #C5B9B0;
+    --text-color: #720002;
+    --text-muted: #8F3948;
 
-    --border-color: rgba(248, 241, 231, 0.15);
+    --border-color: rgba(114, 0, 2, 0.15);
 
     --font-main: 'Inter', sans-serif;
     --font-heading: 'Poppins', sans-serif;
@@ -72,7 +72,7 @@ button {
     width: 100%;
     z-index: 1000;
 
-    background: rgba(11, 11, 11, 0.92);
+    background: rgba(244, 214, 220, 0.95);
     backdrop-filter: blur(15px);
 
     border-bottom: 1px solid var(--border-color);
@@ -95,10 +95,11 @@ button {
     font-size: 22px;
     font-weight: 800;
     letter-spacing: -1px;
+    color: var(--primary-color);
 }
 
 .logo span {
-    color: var(--primary-color);
+    color: #DB8291;
 }
 
 .nav-links {
@@ -122,7 +123,7 @@ button {
 }
 
 .nav-link:hover {
-    color: var(--primary-light);
+    color: var(--primary-color);
 }
 
 .nav-link::after {
@@ -135,7 +136,7 @@ button {
     width: 0;
     height: 2px;
 
-    background: var(--primary-color);
+    background: #DB8291;
 
     transform: translateX(-50%);
     transition: var(--transition);
@@ -147,7 +148,7 @@ button {
 }
 
 .nav-link.active {
-    color: var(--primary-light);
+    color: var(--primary-color);
 }
 
 .contact-nav {
@@ -168,7 +169,7 @@ button {
     display: none;
 
     background: transparent;
-    color: var(--primary-light);
+    color: var(--primary-color);
 
     border: none;
     font-size: 26px;
@@ -188,7 +189,7 @@ button {
 }
 
 .purple {
-    color: var(--primary-light);
+    color: #DB8291;
 }
 
 .section-heading {
@@ -197,7 +198,7 @@ button {
 }
 
 .section-label {
-    color: var(--primary-light);
+    color: #720002;
     font-size: 11px;
     letter-spacing: 3px;
     font-weight: 700;
@@ -210,6 +211,7 @@ button {
     font-size: clamp(28px, 4vw, 40px);
     font-weight: 700;
     margin-bottom: 15px;
+    color: #720002;
 }
 
 .section-heading > p:last-child {
@@ -236,21 +238,21 @@ button {
 }
 
 .primary-btn {
-    background: var(--primary-color);
-    color: var(--primary-light);
+    background: #720002;
+    color: #F4D6DC;
 
-    border: 1px solid var(--primary-color);
+    border: 1px solid #720002;
 }
 
 .primary-btn:hover {
-    background: var(--primary-light);
-    color: var(--primary-color);
+    background: #DB8291;
+    color: #720002;
 
-    border-color: var(--primary-light);
+    border-color: #DB8291;
 
     transform: translateY(-4px);
 
-    box-shadow: 0 8px 25px rgba(91, 15, 24, 0.35);
+    box-shadow: 0 8px 25px rgba(114, 0, 2, 0.25);
 }
 
 
@@ -275,7 +277,7 @@ button {
 }
 
 .hero-small {
-    color: var(--primary-light);
+    color: #720002;
     letter-spacing: 3px;
     font-size: 11px;
     font-weight: 700;
@@ -289,15 +291,17 @@ button {
     line-height: 1.15;
 
     margin-bottom: 12px;
+    color: #720002;
 }
 
 .hero h2 {
     font-size: clamp(20px, 3vw, 28px);
     margin-bottom: 20px;
+    color: #720002;
 }
 
 .typing-text {
-    color: var(--primary-light);
+    color: #DB8291;
 }
 
 .typing-text::after {
@@ -342,15 +346,15 @@ button {
     font-size: 11px;
     font-weight: 700;
 
-    color: var(--text-muted);
+    color: #720002;
 
     transition: var(--transition);
 }
 
 .social-links a:hover {
-    background: var(--primary-color);
-    border-color: var(--primary-color);
-    color: var(--primary-light);
+    background: #720002;
+    border-color: #720002;
+    color: #F4D6DC;
 
     transform: translateY(-5px);
 }
@@ -367,7 +371,7 @@ button {
     position: absolute;
     inset: 15px -15px -15px 15px;
 
-    border: 2px solid var(--primary-color);
+    border: 2px solid #DB8291;
     border-radius: 12px;
 
     z-index: -1;
@@ -415,9 +419,9 @@ button {
 
 .portfolio-card:hover {
     transform: translateY(-8px);
-    border-color: var(--primary-color);
+    border-color: #DB8291;
 
-    box-shadow: 0 15px 35px rgba(91, 15, 24, 0.25);
+    box-shadow: 0 15px 35px rgba(114, 0, 2, 0.15);
 }
 
 .project-image {
@@ -439,7 +443,7 @@ button {
 }
 
 .project-category {
-    color: var(--primary-light);
+    color: #DB8291;
     font-size: 10px;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -448,6 +452,7 @@ button {
 .project-info h3 {
     font-size: 18px;
     margin: 12px 0;
+    color: #720002;
 }
 
 .project-info p {
@@ -466,19 +471,19 @@ button {
 
     padding: 9px 14px;
 
-    border: 1px solid var(--primary-color);
+    border: 1px solid #720002;
     border-radius: 4px;
 
     font-size: 11px;
 
-    color: var(--primary-light);
+    color: #720002;
 
     transition: var(--transition);
 }
 
 .project-btn:hover {
-    background: var(--primary-color);
-    color: var(--primary-light);
+    background: #720002;
+    color: #F4D6DC;
 }
 
 
@@ -517,6 +522,7 @@ button {
     line-height: 1.6;
 
     margin-bottom: 20px;
+    color: #720002;
 }
 
 .about-content > p:not(.section-label) {
@@ -562,7 +568,8 @@ button {
 
 .skill-card:hover {
     transform: translateY(-8px);
-    border-color: var(--primary-color);
+    border-color: #DB8291;
+    background: var(--card-bg-hover);
 }
 
 .skill-icon {
@@ -595,13 +602,14 @@ button {
 .java-icon,
 .git-icon,
 .design-icon {
-    background: var(--primary-color);
-    color: var(--primary-light);
+    background: #DB8291;
+    color: #720002;
 }
 
 .skill-card h3 {
     font-size: 14px;
     margin-bottom: 8px;
+    color: #720002;
 }
 
 .skill-card p {
@@ -640,7 +648,7 @@ button {
 }
 
 .contact-card:hover {
-    border-color: var(--primary-color);
+    border-color: #DB8291;
     transform: translateY(-5px);
 }
 
@@ -652,8 +660,8 @@ button {
     justify-content: center;
     align-items: center;
 
-    background: var(--primary-color);
-    color: var(--primary-light);
+    background: #DB8291;
+    color: #720002;
 
     border-radius: 50%;
 
@@ -665,6 +673,7 @@ button {
 .contact-card h3 {
     margin-bottom: 12px;
     font-size: 16px;
+    color: #720002;
 }
 
 .contact-card p {
@@ -674,14 +683,14 @@ button {
 }
 
 .contact-link {
-    color: var(--primary-light);
+    color: #720002;
     font-size: 12px;
 
     transition: var(--transition);
 }
 
 .contact-link:hover {
-    color: var(--text-color);
+    color: #DB8291;
 }
 
 
@@ -708,14 +717,14 @@ button {
 }
 
 .back-to-top {
-    color: var(--primary-light);
+    color: #720002;
     font-size: 11px;
 
     transition: var(--transition);
 }
 
 .back-to-top:hover {
-    color: var(--text-color);
+    color: #DB8291;
 }
 
 
@@ -920,6 +929,7 @@ button {
     }
 }
 
+
 /* =========================================
    CONTACT MAP
 ========================================= */
@@ -931,26 +941,27 @@ button {
 }
 
 .contact-map-section h2 {
-    color: #F8F1E7;
+    color: #720002;
     font-size: 28px;
     margin-bottom: 10px;
 }
 
 .contact-map-section p {
-    color: #C5B9B0;
+    color: #8F3948;
     margin-bottom: 25px;
 }
 
 #contactMap {
     width: 100%;
     height: 400px;
-    border: 1px solid rgba(248, 241, 231, 0.2);
+    border: 1px solid rgba(114, 0, 2, 0.2);
     border-radius: 16px;
     overflow: hidden;
     z-index: 1;
 }
 
 @media (max-width: 600px) {
+
     .contact-map-section {
         width: calc(100% - 30px);
     }
