@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Zerrudo</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Zerrudo<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" type="button">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="contact.html" class="nav-link contact-nav active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="section contact-section" id="contact">
+
+    <div class="section-heading reveal">
+        <p class="section-label">LET'S CONNECT</p>
+        <h2>Contact <span class="purple">Me</span></h2>
+        <p>Feel free to reach out for collaborations or inquiries.</p>
+    </div>
+
+    <div class="contact-container reveal">
+
+        <div class="contact-card">
+            <div class="contact-icon">✉</div>
+            <h3>Email</h3>
+            <p>wendyzerrudo38@gmail.com</p>
+
+            <a href="mailto:wendyzerrudo38@gmail.com" class="contact-link">
+                Send Email ↗
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">⌕</div>
+            <h3>Social Media</h3>
+            <p>Connect with me online.</p>
+
+            <a href="https://www.facebook.com/wendyloufate.zerrudo"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-link">
+                Visit Profile ↗
+            </a>
+        </div>
+
+    </div>
+
+    <div class="contact-map-section reveal">
+        <h2>Find Me</h2>
+        <p>You can locate me here ↓</p>
+
+        <div id="contactMap"></div>
+    </div>
+
+</section>
+
+<footer class="footer">
+    <p>© <span id="year"></span> Zerrudo EDP. All rights reserved.</p>
+    <a href="#contact" class="back-to-top">Back to Top ↑</a>
+</footer>
+
+<!-- Leaflet JavaScript -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
